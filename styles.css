@@ -1,0 +1,128 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    width: 720;
+    
+
+}
+
+img {
+    width: 150px;
+    height: 100px;
+    
+}
+
+#hero{
+    background-image: url("images/night.jpg");
+    background-size: cover;
+    color: black;
+    height: 300px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    }
+    
+#hero h1{
+    background: #CCCCFF;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    
+}    
+    
+ #hero h2{
+    background: #BB74C4;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: medium;
+    width: 300px;
+
+ }   
+ 
+ #activities{
+    background: #CCCCFF;
+    height: 378;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    }
+    
+ #activity-title{
+    font-size: x-large;
+ }
+    
+ #activity-main{
+    display: flex;
+    justify-content: space-evenly;  
+    margin: 10px;
+    }
+    
+.act-item{
+    padding: 20px;
+    max-width: 200px;
+}
+
+.act-item img{
+    width: 120px;
+    border: 2px solid darkblue;
+    border-radius: 70%;
+}
+
+.act-item p{
+    font-size: small;
+}
+    
+#guide{
+    padding: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: lavender;
+}
+
+#card{
+    width: 400px;
+    height: 300px;
+    border: 1px solid black;
+    padding: 32px;
+    border-radius: 15px;
+    background: lavenderblush;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 6px 3px palevioletred;
+}
+
+#card img{
+    width: 200px;
+    height: 160px;
+	border-radius: 15px;
+	margin-right: 25px;
+    }
+    
+ .card-text h3, p, h4{
+    font-style: italic;
+    font-size: 16px;
+    width: 180px
+
+ }
+ 
+ .card-text h3{
+    font-size: 24px;
+ }
+ 
+ 
+ 
+ 
+ 
